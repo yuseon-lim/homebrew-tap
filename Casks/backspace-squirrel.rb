@@ -14,7 +14,11 @@ cask "backspace-squirrel" do
 
   caveats <<~EOS
     This app is ad hoc signed and not notarized by Apple. macOS may block it.
-    If blocked, wait for a notarized release. Input Monitoring enables Delete reactions.
+    Open Backspace Squirrel from Applications. If the developer cannot be verified,
+    choose Done. Only if you trust and have verified the download, select
+    System Settings > Privacy & Security > Open Anyway for Backspace Squirrel.
+    Stop if macOS reports malware or damage.
+    Input Monitoring enables Delete reactions.
     Accessibility and showing real characters are optional.
   EOS
 end
